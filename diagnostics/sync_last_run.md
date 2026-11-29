@@ -1,6 +1,6 @@
 # Button 4, step 1: the last run
 
-Written 2026-11-29 04:44 UTC
+Written 2026-11-29 07:41 UTC
 
 ```
 1189 leads in the Diablo campaigns in Instantly
@@ -21,22 +21,30 @@ Deputy Managing Director sent only an automatic answer (the subject says "Abwese
 Senior Product Owner sent only an automatic answer (the subject says "Out of office"); it does not count as a reply, so the loop carries on
 CEO sent only an automatic answer (the text says "Automatisch generiert"); it does not count as a reply, so the loop carries on
 Senior Tech Product Owner sent only an automatic answer (the text says "out of the office"); it does not count as a reply, so the loop carries on
-Wrote 6 notes on contacts' timelines (email sent, bounced or replied)
 Bounce notices read from the BOUNCED label: 87 for 72 address(es)
-Email threads: 17 emails since the last run
-Prima: the Sales Director Franchising/Partner Concepts Total Western Switzerland/French-speaking Switzerland was sent their reminder, as a forward of their introduction
+Email threads: 2 emails since the last run
+Cas Holdings: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+TerryWhite Chemmart: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
 Prima: j***@volg.ch is already in Instantly; not added again
 Aldi Switzerland: v***@aldi-suisse.ch is already in Instantly; not added again
 Aligro: k***@aligro.ch is already in Instantly; not added again
-Kreis Suisse S.A.: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Kitwave: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+rialtofoods: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Rowlands Pharmacy: the Managing Director did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Jenbray Foods P/l: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
 Choco Diffusion SA: j***@cdgroup.ch is already in Instantly; not added again
-Aggarwal: the contact was sent their reminder, as a forward of their introduction
 Organic Trader: n***@organictrader.com.au is already in Instantly; not added again
-TAH Northern Trading: no reply to the introduction; the company is now "No response: can restart"
 Nutrition Systems: s***@nutritionsystems.co.nz is already in Instantly; not added again
 Perth Health: v***@phfwa.com is already in Instantly; not added again
 The Market Grocer: i***@themarketgrocer.com is already in Instantly; not added again
-Email threads: 36 companies read in full, 62 with no change since their last reading
-Loop: 0 forwards, 2 reminders, 0 introductions added, 1 contacts closed 48 hours after their reminder, 0 companies replied, 1 finished with no reply (now Unqualified: Contacted, but no response)
+Supplyer Ltd: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+United Wholesale (Scotland): the Executive Chairman did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+A & J Williams (Yorkshire): the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Route To Market Solutions (RTMS): the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Albatross Food: the Company Owner did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Candy Theatre (3 Aces London Ltd): the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Smooth Wholesales: the Director did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Email threads: 23 companies read in full, 74 with no change since their last reading
+Loop: 0 forwards, 0 reminders, 0 introductions added, 13 contacts closed 48 hours after their reminder, 0 companies replied, 0 finished with no reply (now Unqualified: Contacted, but no response)
 Updated 0 contacts and 0 companies in HubSpot
 ```
