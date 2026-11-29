@@ -1,6 +1,6 @@
 # Button 4, step 1: the last run
 
-Written 2026-11-28 22:41 UTC
+Written 2026-11-29 01:40 UTC
 
 ```
 1182 leads in the Diablo campaigns in Instantly
@@ -23,17 +23,17 @@ Deputy Managing Director sent only an automatic answer (the subject says "Abwese
 Senior Product Owner sent only an automatic answer (the subject says "Out of office"); it does not count as a reply, so the loop carries on
 Senior Tech Product Owner sent only an automatic answer (the text says "out of the office"); it does not count as a reply, so the loop carries on
 Bounce notices read from the BOUNCED label: 87 for 72 address(es)
-Email threads: 0 emails since the last run
-Confectionery Warehouse: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Email threads: 1 emails since the last run
 Aldi Switzerland: v***@aldi-suisse.ch is already in Instantly; not added again
 Aligro: k***@aligro.ch is already in Instantly; not added again
-Bensons Trading: the contact was sent their reminder, as a forward of their introduction
+Bensons Trading: the introduction goes to the next contact
+Conga Food: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
 Choco Diffusion SA: j***@cdgroup.ch is already in Instantly; not added again
 Organic Trader: n***@organictrader.com.au is already in Instantly; not added again
 Nutrition Systems: s***@nutritionsystems.co.nz is already in Instantly; not added again
 Perth Health: v***@phfwa.com is already in Instantly; not added again
 The Market Grocer: i***@themarketgrocer.com is already in Instantly; not added again
-Email threads: 13 companies read in full, 68 with no change since their last reading
-Loop: 0 forwards, 1 reminders, 0 introductions added, 1 contacts closed 48 hours after their reminder, 0 companies replied, 0 finished with no reply (now Unqualified: Contacted, but no response)
+Email threads: 11 companies read in full, 70 with no change since their last reading
+Loop: 0 forwards, 0 reminders, 1 introductions added, 1 contacts closed 48 hours after their reminder, 0 companies replied, 0 finished with no reply (now Unqualified: Contacted, but no response)
 Updated 0 contacts and 0 companies in HubSpot
 ```
