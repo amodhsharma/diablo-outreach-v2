@@ -1,6 +1,6 @@
 # Button 4, step 1: the last run
 
-Written 2026-11-29 10:45 UTC
+Written 2026-11-29 13:48 UTC
 
 ```
 1189 leads in the Diablo campaigns in Instantly
@@ -21,28 +21,32 @@ Deputy Managing Director sent only an automatic answer (the subject says "Abwese
 Senior Product Owner sent only an automatic answer (the subject says "Out of office"); it does not count as a reply, so the loop carries on
 CEO sent only an automatic answer (the text says "Automatisch generiert"); it does not count as a reply, so the loop carries on
 Senior Tech Product Owner sent only an automatic answer (the text says "out of the office"); it does not count as a reply, so the loop carries on
-Bounce notices read from the BOUNCED label: 88 for 73 address(es)
-Email threads: 0 emails since the last run
-Cas Holdings: the contact was sent their reminder, as a forward of their introduction
-TerryWhite Chemmart: the contact was sent their reminder, as a forward of their introduction
+Bounce notices read from the BOUNCED label: 89 for 74 address(es)
+Email threads: 8 emails since the last run
+Prestige Foods International Ltd: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Priceline Pharmacy: the contact did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Priceline Pharmacy: the contact was sent their reminder, as a forward of their introduction
 Prima: j***@volg.ch is already in Instantly; not added again
-Spudshed: no reply to the introduction; the company is now "No response: can restart"
-Supabarn  Supermarkets: no reply to the introduction; the company is now "No response: can restart"
+Khans Supa Iga Supermarket Group: no reply to the introduction; the company is now "No response: can restart"
 Aldi Switzerland: v***@aldi-suisse.ch is already in Instantly; not added again
 Aligro: k***@aligro.ch is already in Instantly; not added again
-Kitwave: the contact was sent their reminder, as a forward of their introduction
-rialtofoods: the contact was sent their reminder, as a forward of their introduction
-Four Square Supermarkets (Australia - New Zealand): no reply to the introduction; the company is now "No response: can restart"
-Rowlands Pharmacy: the Deputy Managing Director was sent their reminder, as a forward of their introduction
+Kitwave: the introduction goes to the next contact
+rialtofoods: the introduction goes to the next contact
+Spiroski Foods: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
 Choco Diffusion SA: j***@cdgroup.ch is already in Instantly; not added again
 Organic Trader: n***@organictrader.com.au is already in Instantly; not added again
 Nutrition Systems: s***@nutritionsystems.co.nz is already in Instantly; not added again
 Perth Health: v***@phfwa.com is already in Instantly; not added again
 The Market Grocer: i***@themarketgrocer.com is already in Instantly; not added again
-United Wholesale (Scotland): the Finance Director was sent their reminder, as a forward of their introduction
-Albatross Food: the Head of Buying was sent their reminder, as a forward of their introduction
-Smooth Wholesales: the Account Manager was sent their reminder, as a forward of their introduction
-Email threads: 29 companies read in full, 68 with no change since their last reading
-Loop: 0 forwards, 8 reminders, 0 introductions added, 0 contacts closed 48 hours after their reminder, 0 companies replied, 3 finished with no reply (now Unqualified: Contacted, but no response)
+Panetta Mercato: the Owner / Director did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Panetta Mercato: the Director, Accounts Manager/Payroll was sent their reminder, as a forward of their introduction
+NF Plus (Northern Foods Plus Ltd): the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Lancashire Suppliers Ltd: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Mr Crisp Ltd: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Limpopo Cash and Carry: the Executive Assistant did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Arrow Cash and Carry: the Director did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+AH Importers: the Company inbox (from website) did not reply within 48 hours of their reminder; they are now "Unqualified: Contacted, but no response" (the others there carry on)
+Email threads: 34 companies read in full, 60 with no change since their last reading
+Loop: 0 forwards, 2 reminders, 2 introductions added, 10 contacts closed 48 hours after their reminder, 0 companies replied, 1 finished with no reply (now Unqualified: Contacted, but no response)
 Updated 0 contacts and 0 companies in HubSpot
 ```
